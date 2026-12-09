@@ -87,8 +87,14 @@ h2{font-size:clamp(24px,4.4vw,34px);font-weight:900;color:var(--navy);text-align
 
 /* top article */
 .top-art{margin-top:30px;display:grid;grid-template-columns:.95fr 1.05fr;gap:0;background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(18,51,92,.08)}
-.top-art .img{display:block;background:#eaf2fc}
-.top-art .img img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:16/9}
+.shot-col{background:#eef2f7;padding:18px;display:flex;flex-direction:column;gap:14px}
+.shot{display:block;border-radius:10px;overflow:hidden;border:1px solid #d5dde8;box-shadow:0 8px 20px rgba(18,51,92,.12);max-height:430px;background:#fff}
+.shot img{width:100%;height:auto;display:block}
+.struct{background:#fff;border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.st-h{margin:0 0 6px;font-weight:900;color:var(--navy);font-size:15px}
+.struct ol{margin:0;padding-left:20px;font-size:14px;color:#333}
+.struct li{margin:3px 0}
+.st-meta{margin:8px 0 0;font-size:12.5px;color:var(--blue);font-weight:700}
 .top-art .txt{padding:22px 24px}
 .top-art .kick{display:inline-block;background:#fff3cd;color:#8a6100;font-weight:900;font-size:13px;padding:2px 12px;border-radius:999px}
 .top-art h3{font-size:clamp(19px,2.3vw,23px);color:var(--navy);margin:10px 0 12px;line-height:1.45}
@@ -103,7 +109,7 @@ h2{font-size:clamp(24px,4.4vw,34px);font-weight:900;color:var(--navy);text-align
 .chip{background:#eef4fc;border:1px solid #d6e3f5;border-radius:999px;padding:3px 12px;font-size:13.5px;color:var(--navy)}
 .chip i{font-style:normal;color:var(--green);font-weight:900;margin-left:4px}
 .ta-src{font-size:12px;color:var(--muted);margin:0}
-@media (max-width:900px){.top-art{grid-template-columns:1fr}}
+@media (max-width:900px){.top-art{grid-template-columns:1fr}.top-art .txt{order:-1}}
 
 /* method */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
@@ -332,7 +338,22 @@ footer a{color:#dbe7f7}
       </ul>
     </div>
     <div class="top-art">
-      <a class="img" href="https://zonetech.tw/blogs/wifi-full-bars-but-slow-2026/" target="_blank" rel="noopener" onclick="track('top_article_img')"><img src="https://zonetech.tw/wp-content/uploads/2026/06/cover_wifi_slow_v3.webp" alt="WiFi 滿格卻很慢的成因與排查文章封面" width="1672" height="941" loading="lazy"></a>
+      <div class="shot-col">
+        <a class="shot" href="https://zonetech.tw/blogs/wifi-full-bars-but-slow-2026/" target="_blank" rel="noopener" onclick="track('top_article_img')"><img src="top-article.jpg" alt="蓋斯克官網文章〈WiFi 滿格卻很慢？6 大成因與自我排查全流程〉頁面截圖：標題、主圖、本文重點摘要與適合閱讀對象" width="900" height="1163" loading="lazy"></a>
+        <div class="struct">
+          <p class="st-h">這篇文章的內容與架構</p>
+          <ol>
+            <li>開頭：一句話講清楚「訊號滿格」和「網速快」是兩回事</li>
+            <li>重點摘要框＋適合閱讀對象</li>
+            <li>為什麼滿格不等於網速快（定義與原理）</li>
+            <li>6 大成因，依常見程度排序</li>
+            <li>自我排查清單：照順序做</li>
+            <li>頻道干擾檢測、WiFi 6／6E 與 DFS 頻道選擇</li>
+            <li>結論、推薦閱讀、參考資料、常見問題 FAQ</li>
+          </ol>
+          <p class="st-meta">約 5,700 字｜10 個大標、7 個小標｜3 張比較表｜8 張圖｜FAQ 結構化資料</p>
+        </div>
+      </div>
       <div class="txt">
         <span class="kick">官網流量第一名的文章</span>
         <h3><a href="https://zonetech.tw/blogs/wifi-full-bars-but-slow-2026/" target="_blank" rel="noopener" onclick="track('top_article')">WiFi 滿格卻很慢？6 大成因與自我排查全流程（2026）</a></h3>
