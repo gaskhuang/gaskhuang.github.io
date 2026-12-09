@@ -111,6 +111,55 @@ h2{font-size:clamp(24px,4.4vw,34px);font-weight:900;color:var(--navy);text-align
 .ta-src{font-size:12px;color:var(--muted);margin:0}
 @media (max-width:900px){.top-art{grid-template-columns:1fr}.top-art .txt{order:-1}}
 
+
+/* report panels */
+.rp{background:#fff;border:1px solid #d5dde8;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(18,51,92,.10);margin-bottom:26px}
+.rp-bar{display:flex;align-items:center;gap:10px;background:#f1f3f6;border-bottom:1px solid var(--border);padding:9px 14px;font-size:13px;color:#5a6676}
+.rp-bar i{width:10px;height:10px;border-radius:50%;background:#cfd6df;display:inline-block}
+.rp-bar b{margin-left:6px;color:var(--navy)}
+.rp-bar span{margin-left:auto;background:#e3ecf8;color:var(--blue);font-weight:700;border-radius:999px;padding:0 10px}
+.rp-bar.ai span{background:#fff3cd;color:#8a6100}
+.rp-body{padding:20px}
+.rp-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.rp-h h3{margin:0;font-size:20px;color:var(--navy)}
+.rp-h small{color:var(--muted);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{border:1px solid var(--border);border-radius:12px;padding:12px 14px}
+.kpi span{display:block;font-size:12.5px;color:var(--muted)}
+.kpi b{font-size:24px;font-weight:900;color:var(--ink);line-height:1.3}
+.kpi em{font-style:normal;font-size:12.5px;color:var(--green);font-weight:700;display:block}
+.rp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.rp-card{border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.rp-card h4{margin:0 0 10px;font-size:15px;color:var(--navy)}
+.rt{width:100%;border-collapse:collapse;font-size:13.5px}
+.rt th{text-align:left;color:var(--muted);font-weight:500;border-bottom:1px solid var(--border);padding:6px 4px}
+.rt td{padding:7px 4px;border-bottom:1px solid #f0f2f5;vertical-align:middle}
+.rt td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rt th.n{text-align:right}
+.bar2{height:8px;border-radius:4px;background:#e8eef6;position:relative;min-width:60px}
+.bar2 i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--blue)}
+.bar2.am i{background:#e0a400}
+.bar2 .was{position:absolute;top:-3px;bottom:-3px;width:2px;background:#8696aa}
+.big2{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.big2 div{flex:1;min-width:120px;background:var(--soft);border-radius:10px;padding:10px 12px}
+.big2 b{font-size:26px;font-weight:900;color:var(--blue);display:block;line-height:1.2}
+.big2 span{font-size:12.5px;color:var(--muted)}
+.trend{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;height:150px;margin:6px 0 4px}
+.trend .col{display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.trend .pair{display:flex;gap:4px;align-items:flex-end;height:110px}
+.trend .pair i{width:16px;border-radius:3px 3px 0 0;display:block}
+.trend .c1{background:var(--blue)} .trend .c2{background:#e0a400}
+.trend small{font-size:11.5px;color:var(--muted)}
+.legend{display:flex;gap:14px;font-size:12.5px;color:#444;margin-top:4px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{border:1px solid var(--border);border-radius:999px;padding:2px 10px;font-size:12.5px;background:#fff}
+.pill b{color:var(--blue);margin-left:3px}
+.rp-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.todo{background:#fff8e6;border:1px dashed #e0a400;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#5a4300;margin-top:12px}
+@media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.rp-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.rt .bc{display:none}.rp-body{padding:14px}.rp-card{padding:12px}}
+
 /* method */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
 .step{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px 18px;position:relative}
@@ -371,6 +420,79 @@ footer a{color:#dbe7f7}
           <span class="chip">wifi卡頓<i>1.3</i></span>
         </div>
         <p class="ta-src">2026 年 5 月發布，近 3 個月累計 5,027 次點擊。資料來源：Google Search Console，2026 年 11 月；數字為平均排名。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REPORTS -->
+<section class="alt" id="reports">
+  <div class="wrap">
+    <h2>你的月報會長這樣</h2>
+    <p class="sub">以下是蓋斯克 SEO/AEO 追蹤系統對 zonetech.tw 的實際追蹤數字。簽約後，你的網站會用同樣的格式每月報告。</p>
+    <div class="rp">
+      <div class="rp-bar"><i></i><i></i><i></i><b>月報｜01～03 Google 搜尋</b><span>2026 年 11 月</span></div>
+      <div class="rp-body">
+        <div class="rp-h"><h3>Google 排名與流量</h3><small>zonetech.tw｜資料來源：Google Search Console</small></div>
+        <div class="kpis">
+          <div class="kpi"><span>點擊</span><b>9,161</b><em>去年同月 837，11 倍</em></div>
+          <div class="kpi"><span>曝光</span><b>35.7 萬</b><em>去年同月 6.7 萬，5.4 倍</em></div>
+          <div class="kpi"><span>點擊率</span><b>2.6%</b><em>去年同月 1.3%</em></div>
+          <div class="kpi"><span>排在前 3 名的搜尋字</span><b>120 個</b><em>每月曝光 20 次以上</em></div>
+        </div>
+        <div class="rp-grid">
+          <div class="rp-card"><h4>帶來最多點擊的文章</h4>
+            <table class="rt"><thead><tr><th>文章</th><th class="n">點擊</th><th class="bc"></th><th class="n">名次</th></tr></thead><tbody><tr><td>WiFi 滿格卻很慢？6 大成因</td><td class="n">1,547</td><td class="bc" style="width:28%"><div class="bar2 "><i style="width:97%"></i></div></td><td class="n">4.7</td></tr><tr><td>Mac Studio M5 跑地端 LLM</td><td class="n">745</td><td class="bc" style="width:28%"><div class="bar2 "><i style="width:47%"></i></div></td><td class="n">4.8</td></tr><tr><td>寬頻一直斷線排查指南</td><td class="n">741</td><td class="bc" style="width:28%"><div class="bar2 "><i style="width:46%"></i></div></td><td class="n">6.5</td></tr><tr><td>AI Agent Harness 比較</td><td class="n">625</td><td class="bc" style="width:28%"><div class="bar2 "><i style="width:39%"></i></div></td><td class="n">5.2</td></tr><tr><td>RTX Spark、DGX Spark、Mac Studio 比較</td><td class="n">354</td><td class="bc" style="width:28%"><div class="bar2 "><i style="width:22%"></i></div></td><td class="n">4.4</td></tr></tbody></table>
+          </div>
+          <div class="rp-card"><h4>下個月的優化名單：68 個「差一點」的字</h4>
+            <p style="margin:0 0 10px;font-size:13.5px;color:#444">排在第 5～20 名、每月曝光 100 次以上。這些字推上前 3 名，點擊率通常會明顯提高。</p>
+            <div class="pills"><span class="pill">資訊安全<b>6.7</b></span><span class="pill">中華電信網路異常<b>6.8</b></span><span class="pill">mesh<b>7.6</b></span><span class="pill">nas<b>8.5</b></span><span class="pill">mesh wifi<b>6.4</b></span><span class="pill">防火牆<b>9.4</b></span></div>
+            <p class="rp-note">數字為 Google 平均名次。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rp">
+      <div class="rp-bar ai"><i></i><i></i><i></i><b>月報｜05 AI 推薦</b><span>2026/8/20～10/26</span></div>
+      <div class="rp-body">
+        <div class="rp-h"><h3>AI 有沒有提到蓋斯克</h3><small>Gemini 連網搜尋實測｜38 個客人會問的問題</small></div>
+        <div class="rp-grid">
+          <div class="rp-card"><h4>各主題表現（10/26）</h4>
+            <table class="rt"><thead><tr><th>主題</th><th class="n">引用官網</th><th class="bc"></th><th class="n">點名蓋斯克</th><th class="bc"></th></tr></thead><tbody><tr><td>企業 WiFi</td><td class="n">4/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:100%"></i></div></td><td class="n">3/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:75%"></i></div></td></tr><tr><td>NAS 儲存</td><td class="n">4/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:100%"></i></div></td><td class="n">3/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:75%"></i></div></td></tr><tr><td>場域 WiFi</td><td class="n">4/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:100%"></i></div></td><td class="n">2/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:50%"></i></div></td></tr><tr><td>網路建置</td><td class="n">3/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:75%"></i></div></td><td class="n">2/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:50%"></i></div></td></tr><tr><td>IT 委外</td><td class="n">3/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:75%"></i></div></td><td class="n">1/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:25%"></i></div></td></tr><tr><td>網路問題排除</td><td class="n">3/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:75%"></i></div></td><td class="n">0/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:0%"></i></div></td></tr><tr><td>資安防火牆</td><td class="n">2/4</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:50%"></i></div></td><td class="n">2/4</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:50%"></i></div></td></tr><tr><td>Mesh WiFi</td><td class="n">2/3</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:67%"></i></div></td><td class="n">0/3</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:0%"></i></div></td></tr><tr><td>地端 AI</td><td class="n">0/2</td><td class="bc" style="width:26%"><div class="bar2 "><i style="width:0%"></i></div></td><td class="n">0/2</td><td class="bc" style="width:26%"><div class="bar2 am"><i style="width:0%"></i></div></td></tr></tbody></table>
+            <div class="todo">缺口：「地端 AI」兩個問題都沒引用、也沒提到蓋斯克 → 列入下個月寫作清單。</div>
+          </div>
+          <div>
+            <div class="rp-card" style="margin-bottom:14px"><h4>每次重測的變化</h4>
+              <div class="trend"><div class="col"><div class="pair"><i class="c1" style="height:87px" title="引用 79%"></i><i class="c2" style="height:35px" title="提到 32%"></i></div><small>8/20</small><small><b style="color:var(--blue)">79%</b>｜<b style="color:#b07d00">32%</b></small></div><div class="col"><div class="pair"><i class="c1" style="height:82px" title="引用 75%"></i><i class="c2" style="height:40px" title="提到 36%"></i></div><small>10/15</small><small><b style="color:var(--blue)">75%</b>｜<b style="color:#b07d00">36%</b></small></div><div class="col"><div class="pair"><i class="c1" style="height:78px" title="引用 71%"></i><i class="c2" style="height:35px" title="提到 32%"></i></div><small>10/19</small><small><b style="color:var(--blue)">71%</b>｜<b style="color:#b07d00">32%</b></small></div><div class="col"><div class="pair"><i class="c1" style="height:84px" title="引用 76%"></i><i class="c2" style="height:41px" title="提到 37%"></i></div><small>10/26</small><small><b style="color:var(--blue)">76%</b>｜<b style="color:#b07d00">37%</b></small></div></div>
+              <div class="legend"><span><i style="background:var(--blue)"></i>回答引用 zonetech.tw 的比例</span><span><i style="background:#e0a400"></i>回答文字直接點名蓋斯克的比例</span></div>
+              <p class="rp-note">8/20、10/15 為 28 題，10/19 起擴充為 38 題。</p>
+            </div>
+            <div class="rp-card"><h4>AI 回答裡常一起出現的品牌（次數）</h4><div class="pills"><span class="pill">Aruba<b>7</b></span><span class="pill">Cisco<b>6</b></span><span class="pill">中華電信<b>6</b></span><span class="pill">Synology<b>6</b></span><span class="pill">TP-Link<b>5</b></span><span class="pill">Juniper<b>4</b></span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rp">
+      <div class="rp-bar"><i></i><i></i><i></i><b>月報｜01 網站健檢</b><span>2026/10/29 → 11/16</span></div>
+      <div class="rp-body">
+        <div class="rp-h"><h3>網頁的 AI 友善度分數</h3><small>結構化資料、內容結構、Meta、引用訊號四項加總，滿分 100</small></div>
+        <div class="rp-grid">
+          <div class="rp-card"><h4>10 個重點頁面，修改前後</h4>
+            <table class="rt"><thead><tr><th>頁面</th><th class="n">修改前</th><th class="bc"></th><th class="n">修改後</th></tr></thead><tbody><tr><td>首頁</td><td class="n">67</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:78%"></i><span class="was" style="left:67%"></span></div></td><td class="n"><b>78</b> <span style="color:var(--green);font-weight:700">+11</span></td></tr><tr><td>/wifi/ 無線網路</td><td class="n">75</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:76%"></i><span class="was" style="left:75%"></span></div></td><td class="n"><b>76</b> <span style="color:var(--green);font-weight:700">+1</span></td></tr><tr><td>/network/ 網路建置</td><td class="n">80</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:80%"></i><span class="was" style="left:80%"></span></div></td><td class="n"><b>80</b></td></tr><tr><td>/it-outsourcing/ IT 委外</td><td class="n">86</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:86%"></i><span class="was" style="left:86%"></span></div></td><td class="n"><b>86</b></td></tr><tr><td>/nas/ 雲端儲存</td><td class="n">68</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:81%"></i><span class="was" style="left:68%"></span></div></td><td class="n"><b>81</b> <span style="color:var(--green);font-weight:700">+13</span></td></tr><tr><td>飯店 WiFi 建置指南</td><td class="n">91</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:91%"></i><span class="was" style="left:91%"></span></div></td><td class="n"><b>91</b></td></tr><tr><td>企業 WiFi 建置指南</td><td class="n">91</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:91%"></i><span class="was" style="left:91%"></span></div></td><td class="n"><b>91</b></td></tr><tr><td>IT 委外完整指南</td><td class="n">85</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:91%"></i><span class="was" style="left:85%"></span></div></td><td class="n"><b>91</b> <span style="color:var(--green);font-weight:700">+6</span></td></tr><tr><td>MIS 外包指南</td><td class="n">85</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:85%"></i><span class="was" style="left:85%"></span></div></td><td class="n"><b>85</b></td></tr><tr><td>QNAP vs Synology 比較</td><td class="n">85</td><td class="bc" style="width:34%"><div class="bar2 "><i style="width:91%"></i><span class="was" style="left:85%"></span></div></td><td class="n"><b>91</b> <span style="color:var(--green);font-weight:700">+6</span></td></tr></tbody></table>
+            <p class="rp-note">灰線為修改前分數。/it-outsourcing/ 改版後一度降到 80，補強首段後回到 86。</p>
+          </div>
+          <div>
+            <div class="big2"><div><b>81.3 → 85.0</b><span>10 頁平均分數</span></div><div><b>+13</b><span>/nas/ 單頁最大進步</span></div></div>
+            <div class="rp-card"><h4>這次改了什麼</h4>
+              <ul style="margin:0;padding-left:18px;font-size:14px;color:#333">
+                <li>首頁補 FAQ 結構化資料、加一句定義句</li>
+                <li>/nas/ 改成單一 H1、開頭直接回答問題</li>
+                <li>/wifi/、/nas/ 補社群分享圖</li>
+                <li>兩篇長文移除開頭雜訊，首段抓到真正內文</li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
